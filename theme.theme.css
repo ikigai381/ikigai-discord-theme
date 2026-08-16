@@ -1,0 +1,13 @@
+/**
+ * @name Ikigai Theme
+ * @author ikigai381
+ * @version 1.0.0
+ * @description Custom color theme for Vencord.
+ */
+
+:root {
+  --background-primary: #111111;    
+  --background-secondary: #222222;  
+  --brand-experiment: #ff0055;      
+  --text-normal: #ffffff;           
+}
